@@ -1,0 +1,109 @@
+:root {
+  --hero-start: #0f172a;
+  --hero-end: #1e293b;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #0f172a;
+  background-color: #f8fafc;
+}
+
+/* Hero Section */
+.hero-section {
+  background: linear-gradient(
+    135deg,
+    var(--hero-start),
+    var(--hero-end)
+  );
+
+  min-height: 100vh;
+
+  display: flex;
+  align-items: center;
+}
+
+/* Letter spacing */
+.letter-space {
+  letter-spacing: 0.08em;
+}
+
+/* Cards */
+.card {
+  border-radius: 1rem;
+}
+
+/* Feature hover effect */
+.feature-card {
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-5px);
+
+  box-shadow:
+    0 0.7rem 1.2rem
+    rgb(15 23 42 / 12%);
+}
+
+/* Navbar links */
+.nav-link {
+  transition: color 0.2s ease;
+}
+
+.nav-link:hover {
+  color: #93c5fd;
+}
+
+/* Buttons */
+.btn {
+  border-radius: 0.8rem;
+}
+
+/* Progress bars */
+.progress {
+  height: 10px;
+  border-radius: 20px;
+}
+
+/* Form alert animation */
+#formAlert {
+  transition: opacity 0.3s ease;
+}
+
+/* Project cards */
+#projects .bg-white {
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+#projects .bg-white:hover {
+  transform: translateY(-5px);
+
+  box-shadow:
+    0 0.7rem 1.2rem
+    rgb(15 23 42 / 10%);
+}
+
+/* Footer */
+footer {
+  background-color: white;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+
+  .hero-section {
+    text-align: center;
+    padding-top: 4rem;
+    padding-bottom: 4rem;
+  }
+
+  .hero-section .btn {
+    width: 100%;
+  }
+
+}
